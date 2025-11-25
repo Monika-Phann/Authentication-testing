@@ -1,0 +1,8 @@
+/* src/input.css (Corrected V4 Syntax) */
+
+/* V4 standard import (replaces @tailwind base/components/utilities) */
+@import "tailwindcss";
+
+/* Use the @source directive for content path detection in V4 */
+@source "./index.html";
+@source "./src/**/*.{js,ts,jsx,tsx,html}";
